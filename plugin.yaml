@@ -1,0 +1,7 @@
+id: watchtower
+name: 瞭望台
+version: 0.1.0
+description: 统一的变化收件箱：监视公开 RSS/Atom、GitHub Release 和公开网页文字变化，把新条目集中收进本机收件箱；不绕过登录、验证码，不做抢购。
+apiVersion: "1.0.0"
+depends: [tools, web]
+repository: https://github.com/gfdcgjiy/whalelife-plugin-watchtower
